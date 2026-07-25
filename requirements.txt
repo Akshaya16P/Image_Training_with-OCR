@@ -1,0 +1,8 @@
+streamlit
+pytesseract
+easyocr
+paddleocr
+paddlepaddle
+Pillow
+numpy
+opencv-python-headless
