@@ -1,8 +1,6 @@
 streamlit
 pytesseract
 easyocr
-paddleocr
-paddlepaddle
 Pillow
-numpy
+numpy<2
 opencv-python-headless
